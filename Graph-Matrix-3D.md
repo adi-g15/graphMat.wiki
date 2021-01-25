@@ -1,4 +1,3 @@
-# Graph Matrix 3D
 These are brief documentation of the important parts of `Graph_Matrix_3D`
 
 ## Creating a 3D GraphMatrix
